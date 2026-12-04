@@ -34,9 +34,9 @@
     "provenance": true
   },
   "dependencies": {
-    "@forgesworn/toll-booth": "^6.2.0",
+    "@forgesworn/toll-booth": "^6.5.2",
     "@hono/node-server": "^2.0.12",
-    "@lnurlcash/kit": "0.20.2",
+    "@lnurlcash/kit": "0.21.3",
     "@noble/curves": "^2.0.1",
     "@scure/base": "^2.0.0",
     "402-announce": "^2.2.0",
