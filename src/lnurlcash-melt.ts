@@ -51,6 +51,8 @@ export interface NoteLookup {
  */
 export async function lookupNoteBySpend(noteUrl: string, k1: string): Promise<NoteLookup> {
   const url = new URL(noteUrl)
+  // Read the parsed URL back before changing any part of it.
+  new URL(url.href)
   url.searchParams.delete('sig')
   url.searchParams.delete('c')
   url.searchParams.delete('amount')
