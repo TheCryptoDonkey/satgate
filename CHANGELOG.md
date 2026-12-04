@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.18.1 (2026-12-04)
+
+### Bug Fixes
+
+- read URLs back before changing their parts (#19)
+
+
+
 ## 1.18.0 (2026-10-06)
 
 ### Features
